@@ -1,0 +1,32 @@
+[package]
+name = "rs-primitive2stream"
+version = "0.1.0"
+edition = "2024"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "forbid"
+
+[dependencies.futures]
+version = "0.3"
+default-features = false
+features = [
+	"async-await",
+	"executor",
+	"std",
+]
+
+[dependencies.async-stream]
+version = "0.3"
+default-features = false
+features = [
+]
+
+[dependencies.tokio]
+version = "1"
+default-features = false
+features = [
+	"io-util",
+]
