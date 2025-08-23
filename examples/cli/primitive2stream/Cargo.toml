@@ -1,0 +1,23 @@
+[package]
+name = "primitive2stream"
+version = "0.1.0"
+edition = "2024"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "forbid"
+
+[dependencies.rs-primitive2stream]
+path = "../../.."
+
+[dependencies.tokio]
+version = "1"
+default-features = false
+features = [
+	"macros",
+	"rt-multi-thread",
+	"io-std",
+	"io-util",
+]
